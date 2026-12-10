@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elroi Theka</title>
+<meta name="claude:search" content="Personal website for Elroi Theka, a cybersecurity developer and the cybersecurity specialist for Teutonnia. Visitors read about his roles, focus areas and selected work, and find how to get in touch. The look is a bold steel-and-crimson portfolio with a large shield-and-lattice emblem and a slowly sweeping scan ring. Also known as a portfolio, personal homepage or security profile.">
+<meta name="description" content="Elroi Theka — Cybersecurity Developer and Teutonnia Cybersecurity Specialist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: steady, exact, quietly confident — a security professional's calling card.
+   IDEA: a hardened identity certificate — the site behaves like a signed credential.
+   PICTURE: a forged shield of lattice plates around a keyhole, with a scan ring sweeping it.
+   COLOUR and TYPE: steel ink and white, one deep iron band, Teutonnia crimson as the only accent; Archivo heavy + Source Sans 3.
+   LAYOUT: name across the top, emblem dominant; then full-width bands: roles, focus, work, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f12);--ink:light-dark(#121418,#eceef1);--mute:light-dark(#555c66,#a2a9b3);--line:light-dark(#dfe2e6,#262a31);--iron:light-dark(#1a1e24,#15181d);--iron2:light-dark(#252a32,#1d2128);--red:#c4142f;--red2:light-dark(#9e0f25,#e23a52);--card:light-dark(#f4f5f7,#151820)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px Archivo,sans-serif}
+.brand svg{width:26px;height:26px}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:600;font-size:16px;padding:10px 12px;border-radius:6px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{background:var(--card)}
+@media(max-width:600px){.links a{padding:8px 9px;font-size:15px}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Elroi Theka, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 7v8c0 8-5 13-12 15C9 28 4 23 4 15V7z" fill="var(--red)"/><circle cx="16" cy="14" r="3.4" fill="#fff"/><path d="M14.6 16h2.8l1 6h-4.8z" fill="#fff"/></svg>
+      Elroi Theka
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about">About</a><a href="#roles">Roles</a><a href="#focus">Focus</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(52px,9vw,112px);font-weight:900;letter-spacing:-.02em;line-height:.95}
+.hero h1 span{display:block}
+.titles{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.titles li{display:flex;align-items:center;gap:12px;font:700 clamp(18px,2vw,22px)/1.25 Archivo,sans-serif}
+.titles li::before{content:"";flex:none;width:12px;height:12px;background:var(--red);transform:rotate(45deg)}
+.lede{color:var(--mute);max-width:46ch;margin:22px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font:700 16px Archivo,sans-serif;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--red);border-color:var(--red);color:#fff}
+.btn.p:hover{background:var(--red2);border-color:var(--red2)}
+.btn:not(.p):hover{background:var(--card)}
+.emblem{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end;border-radius:24px;background:radial-gradient(120% 90% at 30% 20%,var(--iron2),var(--iron));overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.emblem svg{position:absolute;inset:0;width:100%;height:100%}
+.sweep{transform-origin:280px 280px;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{position:absolute;left:18px;bottom:16px;right:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#c7ccd4;font:600 14px "Source Sans 3",sans-serif}
+.tag b{color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.emblem{justify-self:stretch;max-width:none;aspect-ratio:4/3}}
+</style>
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1><span>Elroi</span><span>Theka</span></h1>
+      <ul class="titles">
+        <li>Cybersecurity Developer</li>
+        <li>Teutonnia Cybersecurity Specialist</li>
+      </ul>
+      <p class="lede">Building systems that hold under pressure — and keeping Teutonnia's people, data and infrastructure out of reach of those who shouldn't have it.</p>
+      <div class="cta">
+        <a class="btn p" href="#contact">Get in touch</a>
+        <a class="btn" href="#roles">View roles</a>
+      </div>
+    </div>
+    <div class="emblem" role="img" aria-label="A crimson shield made of lattice plates around a keyhole, with a scan ring sweeping across it">
+      <svg viewBox="0 0 560 560" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+          <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2324b"/><stop offset=".55" stop-color="#c4142f"/><stop offset="1" stop-color="#7d0a1c"/></linearGradient>
+          <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e23a52" stop-opacity="0"/><stop offset="1" stop-color="#e23a52" stop-opacity=".35"/></linearGradient>
+          <clipPath id="clip"><path d="M280 92 428 150v104c0 104-62 172-148 200-86-28-148-96-148-200V150z"/></clipPath>
+          <symbol id="hex" viewBox="-20 -23 40 46"><path d="M0-22 19-11v22L0 22-19 11v-22z"/></symbol>
+        </defs>
+        <rect width="560" height="560" fill="url(#grid)"/>
+        <g fill="none" stroke="#ffffff" stroke-opacity=".09"><circle cx="280" cy="280" r="120"/><circle cx="280" cy="280" r="190"/><circle cx="280" cy="280" r="258"/></g>
+        <g class="sweep"><path d="M280 280 L280 22 A258 258 0 0 1 503 151 Z" fill="url(#sw)"/><line x1="280" y1="280" x2="503" y2="151" stroke="#ff6b7f" stroke-opacity=".7" stroke-width="2"/></g>
+        <path d="M290 104 438 162v104c0 104-62 172-148 200-86-28-148-96-148-200V162z" fill="#000" opacity=".35"/>
+        <path d="M280 92 428 150v104c0 104-62 172-148 200-86-28-148-96-148-200V150z" fill="url(#sh)"/>
+        <g clip-path="url(#clip)" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="2" id="lat"></g>
+        <path d="M280 92 428 150v104c0 104-62 172-148 200-86-28-148-96-148-200V150z" fill="none" stroke="#ffb3be" stroke-opacity=".55" stroke-width="3"/>
+        <path d="M280 120 404 168v86c0 90-52 148-124 174-72-26-124-84-124-174v-86z" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="1.5"/>
+        <circle cx="280" cy="250" r="44" fill="#14171c"/>
+        <path d="M262 278h36l12 78h-60z" fill="#14171c"/>
+        <circle cx="280" cy="250" r="44" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="2"/>
+        <circle cx="272" cy="242" r="10" fill="#ffffff" fill-opacity=".14"/>
+        <g fill="#ff8a9b"><circle cx="118" cy="120" r="4"/><circle cx="452" cy="420" r="4"/><circle cx="470" cy="110" r="3"/><circle cx="96" cy="404" r="3"/></g>
+      </svg>
+      <div class="tag"><span><b>Status</b> · Active</span><span><b>Domain</b> · elroitheka.site</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);border-top:1px solid var(--line)}
+.about p{margin:0 0 16px;max-width:66ch}
+.about p:first-child{font-size:20px;color:var(--ink)}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about">
+  <div class="wrap about">
+    <h2>Security is built in, not bolted on.</h2>
+    <div>
+      <p>I'm Elroi Theka, a cybersecurity developer. I write the tooling, checks and safeguards that keep a community's systems trustworthy, and I treat every new feature as something an attacker will eventually test.</p>
+      <p>As Teutonnia's Cybersecurity Specialist, I'm responsible for keeping its accounts, servers and internal information secure: hardening access, watching for threats, and making sure members know how to protect themselves.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.roles{background:var(--iron);color:#eef0f3}
+.roles .sub{color:#aab1bb;margin:12px 0 36px;max-width:60ch}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.role{background:var(--iron2);border:1px solid #333944;border-radius:16px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+.role .k{font:700 15px "Source Sans 3",sans-serif;color:#ff8a9b}
+.role h3{font-size:clamp(24px,2.6vw,30px);color:#fff}
+.role p{margin:0;color:#c7ccd4}
+.role ul{margin:0;padding-left:20px;color:#dfe3e8}
+.role li{margin:4px 0}
+.role li::marker{color:var(--red)}
+@media(max-width:760px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band roles" id="roles">
+  <div class="wrap">
+    <h2>Two roles, one mandate</h2>
+    <p class="sub">Building secure systems as a developer, and defending them as Teutonnia's specialist.</p>
+    <div class="rgrid">
+      <article class="role">
+        <span class="k">Developer</span>
+        <h3>Cybersecurity Developer</h3>
+        <p>Designing and writing software with security as a first requirement.</p>
+        <ul>
+          <li>Secure-by-design tools, bots and services</li>
+          <li>Authentication, permissions and access control</li>
+          <li>Logging, alerting and audit trails</li>
+          <li>Code review with an attacker's eye</li>
+        </ul>
+      </article>
+      <article class="role">
+        <span class="k">Teutonnia</span>
+        <h3>Teutonnia Cybersecurity Specialist</h3>
+        <p>Protecting Teutonnia's members, servers and internal information.</p>
+        <ul>
+          <li>Server and account hardening</li>
+          <li>Threat monitoring and incident response</li>
+          <li>Operational security guidance for members</li>
+          <li>Access reviews and leak prevention</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:16px;overflow:hidden;margin-top:36px}
+.f{background:var(--bg);padding:26px 24px;display:grid;gap:10px;align-content:start}
+.f svg{width:40px;height:40px}
+.f p{margin:0;color:var(--mute)}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="focus">
+  <div class="wrap">
+    <h2>What I focus on</h2>
+    <div class="fgrid" id="fgrid"></div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--card)}
+.wlist{display:grid;gap:14px;margin-top:32px}
+.w{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.w .n{font:900 34px Archivo,sans-serif;color:var(--red)}
+.w p{margin:6px 0 0;color:var(--mute)}
+.w .s{font:700 14px "Source Sans 3",sans-serif;padding:6px 12px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap}
+.note{font-size:14px;color:var(--mute);margin:16px 0 0}
+@media(max-width:640px){.w{grid-template-columns:1fr;gap:8px}.w .n{font-size:26px}.w .s{justify-self:start}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <div class="wlist" id="wlist"></div>
+    <p class="note">Example entries — replace with your own projects.</p>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.contact h2{font-size:clamp(36px,5vw,56px)}
+.contact p{margin:14px 0 0;max-width:52ch;color:#ffe3e7}
+.clist{display:grid;gap:12px}
+.c{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:16px 18px}
+.c b{font:700 17px Archivo,sans-serif}
+.c span{color:#ffe3e7;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;border-radius:8px;border:0;background:#fff;color:#7d0a1c;font:700 15px Archivo,sans-serif;cursor:pointer}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Report a concern or get in touch</h2>
+      <p>For security concerns affecting Teutonnia, development work, or anything else, reach out directly. Never share passwords or private keys with anyone — including me.</p>
+    </div>
+    <div class="clist" id="clist"></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--iron);color:#aab1bb;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px max(5vw,16px)}
+footer b{color:#fff;font-family:Archivo,sans-serif}
+</style>
+<footer>
+  <div class="wrap"><span><b>Elroi Theka</b> · Cybersecurity Developer · Teutonnia Cybersecurity Specialist</span><span id="yr">© elroitheka.site</span></div>
+</footer>
+
+<script>
+{
+const I={
+ shield:'<path d="M20 4 33 9v9c0 9-6 15-13 18C13 33 7 27 7 18V9z" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/><path d="m14 19 4 4 8-8" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+ code:'<path d="m14 12-8 8 8 8M26 12l8 8-8 8" fill="none" stroke="var(--red)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m22 8-4 24" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>',
+ eye:'<path d="M4 20s6-11 16-11 16 11 16 11-6 11-16 11S4 20 4 20z" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="20" r="5" fill="var(--ink)"/>',
+ key:'<circle cx="13" cy="20" r="7" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M20 20h15M30 20v6M35 20v4" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>',
+ alarm:'<path d="M10 28V19a10 10 0 0 1 20 0v9" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M6 31h28M20 5v3M7 11l2 2M33 11l-2 2" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>',
+ people:'<circle cx="14" cy="14" r="5" fill="none" stroke="var(--red)" stroke-width="3"/><circle cx="27" cy="16" r="4" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M5 32c1-6 5-9 9-9s8 3 9 9M23 32c1-4 3-7 6-7s5 3 6 7" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>'
+};
+const focus=[
+ ['shield','Hardening','Locking down servers, roles and permissions so the default answer is no.'],
+ ['code','Secure development','Writing and reviewing code that validates input and fails safely.'],
+ ['eye','Threat monitoring','Watching logs and activity for raids, leaks and suspicious access.'],
+ ['key','Access control','Least-privilege roles, strong authentication and regular access reviews.'],
+ ['alarm','Incident response','Containing problems fast, then fixing the cause, not just the symptom.'],
+ ['people','Member awareness','Clear OPSEC guidance so people can spot phishing and protect accounts.']
+];
+document.getElementById('fgrid').innerHTML=focus.map(([i,t,d])=>`<div class="f"><svg viewBox="0 0 40 40" aria-hidden="true">${I[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const work=[
+ ['01','Teutonnia server hardening','Restructured roles and channel permissions to least privilege, with audit logging on sensitive actions.','Ongoing'],
+ ['02','Anti-raid and alert system','Automated detection of mass joins and suspicious activity, with instant alerts to staff.','Deployed'],
+ ['03','Member OPSEC guide','A plain-language guide to account security, phishing and safe information handling.','Published']
+];
+document.getElementById('wlist').innerHTML=work.map(([n,t,d,s])=>`<article class="w"><span class="n">${n}</span><div><h3>${t}</h3><p>${d}</p></div><span class="s">${s}</span></article>`).join('');
+
+const contact=[
+ ['Website','elroitheka.site'],
+ ['Discord','Add your Discord handle'],
+ ['Email','Add your email address']
+];
+const cl=document.getElementById('clist');
+cl.innerHTML=contact.map(([k,v],i)=>`<div class="c"><div><b>${k}</b><br><span>${v}</span></div><button class="copy" data-i="${i}" type="button">Copy</button></div>`).join('');
+cl.addEventListener('click',async e=>{
+ const b=e.target.closest('.copy');if(!b)return;
+ try{await navigator.clipboard.writeText(contact[+b.dataset.i][1]);b.textContent='Copied';}catch{b.textContent='Copy failed';}
+ setTimeout(()=>b.textContent='Copy',1600);
+});
+
+document.getElementById('yr').textContent='© '+new Date().getFullYear()+' elroitheka.site';
+
+const lat=document.getElementById('lat');
+let h='';for(let r=0;r<12;r++)for(let c=0;c<10;c++){const x=120+c*38+(r%2?19:0),y=80+r*33;h+=`<use href="#hex" x="${x-17}" y="${y-19}" width="34" height="38"/>`;}
+lat.innerHTML=h;
+}
+</script>
+</body>
+</html>
