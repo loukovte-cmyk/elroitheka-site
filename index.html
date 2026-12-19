@@ -595,6 +595,40 @@ o.querySelector('button').addEventListener('click',c);
 o.querySelector('.go').addEventListener('click',c);
 addEventListener('keydown',e=>{if(e.key==='Escape')c()});
 if(!o.hidden)o.querySelector('.go').focus();})();
-</script>   
+<script>
+(()=>{const o=document.getElementById('joinov'),L='https://discord.gg/ewkwbZyYzE';
+try{if(sessionStorage.getItem('joined'))o.hidden=true}catch{}
+if(!o.hidden)document.body.style.overflow='hidden';
+const c=()=>{o.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem('joined','1')}catch{}};
+o.querySelector('.go').addEventListener('click',c);
+o.querySelector('button').addEventListener('click',()=>{window.open(L,'_blank','noopener');c()});
+addEventListener('keydown',e=>{if(e.key==='Escape')c()});
+if(!o.hidden)o.querySelector('.go').focus();})();
+</script>  
+<style>
+#joinov{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px;text-align:center;background:radial-gradient(70% 60% at 50% 40%,#3a0b16,#07090c 75%);color:#fff}
+#joinov[hidden]{display:none}
+#joinov h2{font:900 clamp(56px,13vw,170px)/.9 Archivo,sans-serif;letter-spacing:-.03em;margin:0;background:linear-gradient(100deg,#ffc94d,#e8a317 40%,#e0213d);-webkit-background-clip:text;background-clip:text;color:transparent}
+#joinov p{margin:0;font:600 clamp(18px,2.4vw,26px) "Source Sans 3",sans-serif;color:#d5dae1}
+#joinov .go{display:inline-flex;align-items:center;min-height:64px;padding:0 44px;border-radius:14px;background:#e0213d;color:#fff;font:900 clamp(20px,3vw,28px) Archivo,sans-serif;text-decoration:none}
+#joinov .go:hover{background:#ff4d65}
+#joinov button{min-height:44px;padding:0 20px;background:none;border:0;color:#9aa3af;font:600 16px "Source Sans 3",sans-serif;cursor:pointer;text-decoration:underline}
+</style>
+<div id="joinov" role="dialog" aria-modal="true" aria-labelledby="joint">
+  <h2 id="joint">JOIN OUR SERVER</h2>
+  <p>Join the official Discord.</p>
+  <a class="go" href="https://discord.gg/ewkwbZyYzE" target="_blank" rel="noopener">Join the official Discord</a>
+  <button type="button">Continue to the site</button>
+</div>
+<script>
+(()=>{const o=document.getElementById('joinov');
+try{if(sessionStorage.getItem('joined'))o.hidden=true}catch{}
+if(!o.hidden)document.body.style.overflow='hidden';
+const c=()=>{o.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem('joined','1')}catch{}};
+o.querySelector('button').addEventListener('click',c);
+o.querySelector('.go').addEventListener('click',c);
+addEventListener('keydown',e=>{if(e.key==='Escape')c()});
+if(!o.hidden)o.querySelector('.go').focus();})();
+</script>
 </body>
 </html>
