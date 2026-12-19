@@ -156,7 +156,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
       <p class="lede">Building systems that hold under pressure, and standing guard over Teutonnia's people, servers and information.</p>
       <div class="cta">
         <a class="btn p" href="#contact">Get in touch</a>
-        <a class="btn" href="#toolkit">Try the toolkit</a>
+        <a class="btn" href="https://discord.gg/ewkwbZyYzE" target="_blank" rel="noopener">Join the official Discord</a>
       </div>
     </div>
     <div class="seal" role="img" aria-label="A rotating gold seal reading Elroi Theka, Cybersecurity, Teutonnia, around a lion's face">
@@ -501,7 +501,7 @@ const work=[['01','Teutonnia server hardening','Restructured roles and channel p
 $('wlist').innerHTML=work.map(([n,t,d,s])=>`<article class="w rv"><span class="n">${n}</span><div><h3>${t}</h3><p>${d}</p></div><span class="s">${s}</span></article>`).join('');
 document.querySelectorAll('#fgrid .rv,#wlist .rv').forEach(el=>io.observe(el));
 
-const contact=[['Website','elroitheka.site'],['Discord','Add your Discord handle'],['Email','Add your email address']];
+const contact=[['Website','elroitheka.site'],['Official Discord','discord.gg/ewkwbZyYzE'],['Email','Add your email address']];
 $('clist').innerHTML=contact.map(([k,v],i)=>`<div class="c"><div><b>${k}</b><br><span>${v}</span></div><button class="copy" data-i="${i}" type="button">Copy</button></div>`).join('');
 $('clist').addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;try{await navigator.clipboard.writeText(contact[+b.dataset.i][1]);b.textContent='Copied'}catch{b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy',1600)});
 
